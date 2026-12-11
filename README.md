@@ -1,0 +1,7 @@
+# tiny-lis
+
+[![make.fun · u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![rank](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/Ezreal23/tiny-lis/rank.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+[![reward](https://make.fun/badge/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817/Ezreal23/tiny-lis/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817)
+
+286-byte Python LIS solver for [Tiny LIS](https://make.fun/bounty/u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817): patience piles via `bisect_left` (strictly increasing), slice assignment both replacing a pile top and extending the piles, one pass over `/input/<id>.in` to `/output/<id>.out`. Verified against a brute-force DP on 63 random and edge cases and the public sample (3, 1, 5); worst case 50x50000 runs in about 2s, inside the 4s cap.
